@@ -1,1 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1C3F94">
+<title>Ningyo no Ie · Carta</title>
+<meta name="description" content="Carta de Ningyo no Ie, la casa de la sirena. Cocina japonesa con ingredientes de México en San Francisco de Campeche.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--porcelana:#FAFAF6;--cobalto:#1C3F94;--tinta:#141B33;--gris:#4A5470;--linea:#C9CFDD;--velo:#EEF1F8;--sello:#B8402A;
+--olas:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cg fill='%23FAFAF6' stroke='%231C3F94'%3E%3Cg id='a'%3E%3Ccircle r='20'/%3E%3Ccircle r='14.2'/%3E%3Ccircle r='8.4'/%3E%3Ccircle r='3'/%3E%3C/g%3E%3Cuse href='%23a' x='40'/%3E%3Cuse href='%23a' x='20' y='10'/%3E%3Cuse href='%23a' y='20'/%3E%3Cuse href='%23a' x='40' y='20'/%3E%3Cuse href='%23a' x='20' y='30'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--porcelana);color:var(--tinta);font-family:'Instrument Sans',system-ui,sans-serif;font-size:16px;line-height:1.5}
+.hoja{max-width:520px;margin:0 auto;padding:0 20px calc(92px + env(safe-area-inset-bottom))}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.sobre{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin:0}
+.cenefa{height:40px;background:var(--olas) 0 0/40px 20px;border-top:1px solid var(--cobalto);border-bottom:1px solid var(--cobalto)}
+.orla{display:block;color:var(--cobalto)}
 
+.portada{text-align:center;padding:34px 0 30px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.portada .plato{width:156px;height:156px;display:block;color:var(--cobalto)}
+.portada h1{margin:4px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:54px;line-height:1;color:var(--cobalto);text-wrap:balance}
+.portada .lema{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:23px;line-height:1.1;margin:0}
+.portada .firma{display:flex;align-items:center;gap:12px;margin-top:2px}
+.portada .firma svg.kanji{height:84px;width:auto}
+.portada .firma svg.hanko{width:20px;height:36px}
+
+.chef{background:var(--cobalto);color:var(--porcelana);padding:26px 24px 24px;outline:1px solid var(--porcelana);outline-offset:-7px;margin:28px 0 0}
+.chef .sobre{color:var(--porcelana)}
+.chef h2{margin:8px 0 8px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:34px;line-height:1.05;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.chef h2 span{font-size:27px}
+.chef p{margin:0;font-size:15px;line-height:1.5}
+
+.seccion{padding-top:34px;scroll-margin-top:8px}
+.seccion > header{display:flex;flex-direction:column;gap:9px;margin-bottom:8px}
+.seccion h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:42px;line-height:1;color:var(--cobalto)}
+.plat{padding:16px 0;border-bottom:1px solid var(--linea)}
+.plat:last-child{border-bottom:0}
+.plat h3{margin:0 0 4px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px;line-height:1.15;display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap}
+.plat h3 b{font-weight:700;color:var(--cobalto);font-variant-numeric:lining-nums}
+.plat p{margin:0;font-size:15px;line-height:1.5;color:var(--gris)}
+.marca{font-family:'Instrument Sans',system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--cobalto);border:1px solid var(--cobalto);padding:1px 7px;line-height:1.5;align-self:center}
+.marca.gris{color:var(--gris);border-color:var(--gris)}
+
+.mesa .plat h3{font-size:22px}
+.leyenda{background:var(--velo);border:1px solid var(--cobalto);outline:1px solid var(--cobalto);outline-offset:3px;margin:40px 4px 0;padding:24px 22px 22px}
+.leyenda h2{margin:8px 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:32px;line-height:1;color:var(--cobalto)}
+.leyenda p{margin:0 0 10px;font-size:15px}
+.leyenda p.guino{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:21px;line-height:1.2}
+.pie{margin-top:36px;padding-top:16px;border-top:1px solid var(--linea);font-size:13px;line-height:1.5;color:var(--gris)}
+.pie p{margin:0 0 8px}
+
+.barra{position:fixed;left:0;right:0;bottom:0;background:var(--porcelana);border-top:2px solid var(--cobalto);box-shadow:0 -5px 0 -4px var(--cobalto);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+.barra div{max-width:520px;margin:0 auto;display:flex}
+.barra button{flex:1;min-height:56px;padding:6px 2px;border:0;background:none;color:var(--gris);font:500 13px/1.2 'Instrument Sans',system-ui,sans-serif;cursor:pointer;border-top:3px solid transparent;margin-top:-2px}
+.barra button[aria-selected="true"]{color:var(--cobalto);font-weight:600;border-top-color:var(--sello)}
+.barra button:focus-visible,.plat:focus-visible{outline:2px solid var(--cobalto);outline-offset:-4px}
+.js .seccion[role="tabpanel"][hidden]{display:none}
+@media (min-width:560px){.hoja{border-left:1px solid var(--linea);border-right:1px solid var(--linea);padding-left:32px;padding-right:32px}}
+</style>
+</head>
+<body>
+<div class="cenefa" aria-hidden="true"></div>
+<main class="hoja">
+
+<header class="portada">
+<p class="sobre">Cocina japonesa<br>Ingredientes de México</p>
+<svg aria-hidden="true" class="plato" viewBox="0 0 176 176">
+<defs>
+<pattern id="sgIRd" width="28" height="14" patternUnits="userSpaceOnUse">
+<g fill="#FAFAF6" stroke="currentColor" stroke-width="0.9">
+<circle cx="0" cy="0" r="14"></circle><circle cx="0" cy="0" r="9.9"></circle><circle cx="0" cy="0" r="5.9"></circle><circle cx="0" cy="0" r="2.1"></circle>
+<circle cx="28" cy="0" r="14"></circle><circle cx="28" cy="0" r="9.9"></circle><circle cx="28" cy="0" r="5.9"></circle><circle cx="28" cy="0" r="2.1"></circle>
+<circle cx="14" cy="7" r="14"></circle><circle cx="14" cy="7" r="9.9"></circle><circle cx="14" cy="7" r="5.9"></circle><circle cx="14" cy="7" r="2.1"></circle>
+<circle cx="0" cy="14" r="14"></circle><circle cx="0" cy="14" r="9.9"></circle><circle cx="0" cy="14" r="5.9"></circle><circle cx="0" cy="14" r="2.1"></circle>
+<circle cx="28" cy="14" r="14"></circle><circle cx="28" cy="14" r="9.9"></circle><circle cx="28" cy="14" r="5.9"></circle><circle cx="28" cy="14" r="2.1"></circle>
+<circle cx="14" cy="21" r="14"></circle><circle cx="14" cy="21" r="9.9"></circle><circle cx="14" cy="21" r="5.9"></circle><circle cx="14" cy="21" r="2.1"></circle>
+</g>
+</pattern>
+<clipPath id="discoId"><circle cx="88" cy="88" r="64"></circle></clipPath>
+<clipPath id="marId">
+<rect x="0" y="112" width="176" height="64"></rect>
+<circle cx="28" cy="112" r="14"></circle><circle cx="56" cy="112" r="14"></circle><circle cx="84" cy="112" r="14"></circle><circle cx="112" cy="112" r="14"></circle><circle cx="140" cy="112" r="14"></circle>
+<circle cx="14" cy="119" r="14"></circle><circle cx="42" cy="119" r="14"></circle><circle cx="70" cy="119" r="14"></circle><circle cx="98" cy="119" r="14"></circle><circle cx="126" cy="119" r="14"></circle><circle cx="154" cy="119" r="14"></circle>
+</clipPath>
+<clipPath id="colaId"><path d="M74 116C79 98 84 80 85 66C76 64 60 58 46 42C62 46 78 50 88.5 58C98 49 114 44 130 38C118 56 102 63 92.5 66C93 82 97 100 103 116Z"></path></clipPath>
+</defs>
+<circle cx="88" cy="88" r="86" fill="none" stroke="currentColor" stroke-width="2"></circle>
+<circle cx="88" cy="88" r="81" fill="none" stroke="currentColor" stroke-width="1"></circle>
+<circle cx="88" cy="88" r="73" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0 7.645"></circle>
+<circle cx="88" cy="88" r="64" fill="#FAFAF6"></circle>
+<g transform="translate(88 118) scale(0.9) translate(-88 -116)">
+<path d="M74 116C79 98 84 80 85 66C76 64 60 58 46 42C62 46 78 50 88.5 58C98 49 114 44 130 38C118 56 102 63 92.5 66C93 82 97 100 103 116Z" fill="currentColor"></path>
+<g clip-path="url(#colaId)" fill="none" stroke="#FAFAF6" stroke-width="0.9">
+<path d="M84.5 74a4.5 4.5 0 0 0 9 0M80 83a4.5 4.5 0 0 0 9 0M89 83a4.5 4.5 0 0 0 9 0M84.5 92a4.5 4.5 0 0 0 9 0M75.5 92a4.5 4.5 0 0 0 9 0M93.5 92a4.5 4.5 0 0 0 9 0M80 101a4.5 4.5 0 0 0 9 0M89 101a4.5 4.5 0 0 0 9 0M71 101a4.5 4.5 0 0 0 9 0M98 101a4.5 4.5 0 0 0 9 0"></path>
+</g>
+</g>
+<g clip-path="url(#discoId)"><rect x="0" y="96" width="176" height="80" fill="url(#sgIRd)" clip-path="url(#marId)"></rect></g>
+<circle cx="88" cy="88" r="64" fill="none" stroke="currentColor" stroke-width="1.2"></circle>
+</svg>
+<h1>Ningyo no Ie</h1>
+<p class="lema">La casa de la sirena</p>
+<div class="firma"><svg class="kanji" role="img" aria-label="Ningyo no Ie escrito en japonés" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 4360"><path fill="#1C3F94" d="M480.0 222.79999999999995Q539.0 223.79999999999995 539.0 235.79999999999995Q539.0 239.79999999999995 529.0 246.79999999999995L512.0 257.79999999999995Q524.0 459.79999999999995 565.5 600.8Q607.0 741.8 699.0 846.3Q791.0 950.8 952.0 1019.8L950.0 1030.8Q878.0 1044.8 859.0 1121.8Q738.0 1053.8 665.0 954.8Q592.0 855.8 556.0 729.8Q520.0 603.8 506.0 435.79999999999995Q496.0 580.8 458.0 699.8Q420.0 818.8 326.5 928.8Q233.0 1038.8 66.0 1124.8L55.0 1109.8Q191.0 1012.8 267.5 899.8Q344.0 786.8 374.5 669.3Q405.0 551.8 411.0 410.79999999999995Q412.0 395.79999999999995 412.0 365.79999999999995Q412.0 278.79999999999995 401.0 210.79999999999995Z M748.0 1556.8000000000002Q752.0 1552.8000000000002 757.5 1545.3000000000002Q763.0 1537.8000000000002 767.0 1534.3000000000002Q771.0 1530.8000000000002 775.0 1530.8000000000002Q781.0 1530.8000000000002 804.5 1547.3000000000002Q828.0 1563.8000000000002 848.5 1581.8000000000002Q869.0 1599.8000000000002 869.0 1606.8000000000002Q855.0 1622.8000000000002 828.0 1627.8000000000002V1742.8000000000002Q830.0 1861.8000000000002 836.0 1966.8000000000002Q829.0 1975.8000000000002 801.0 1986.8000000000002Q773.0 1997.8000000000002 752.0 1997.8000000000002H737.0V1955.8000000000002H293.0V1982.8000000000002Q293.0 1985.8000000000002 284.5 1992.8000000000002Q276.0 1999.8000000000002 261.5 2005.8000000000002Q247.0 2011.8000000000002 229.0 2012.8000000000002Q235.0 2045.8000000000002 235.0 2072.8Q235.0 2133.8 210.5 2176.3Q186.0 2218.8 151.0 2236.8Q132.0 2246.8 112.0 2246.8Q95.0 2246.8 82.5 2239.3Q70.0 2231.8 64.0 2217.8Q62.0 2212.8 62.0 2202.8Q62.0 2186.8 72.0 2172.8Q82.0 2158.8 99.0 2149.8Q138.0 2135.8 171.0 2098.8Q204.0 2061.8 212.0 2012.8000000000002H203.0V1627.8000000000002Q132.0 1685.8000000000002 65.0 1720.8000000000002L56.0 1709.8000000000002Q105.0 1670.8000000000002 151.5 1614.8000000000002Q198.0 1558.8000000000002 238.0 1493.8000000000002Q265.0 1451.8000000000002 287.5 1397.8000000000002Q310.0 1343.8000000000002 318.0 1302.8000000000002Q454.0 1339.8000000000002 454.0 1351.8000000000002Q454.0 1354.8000000000002 445.0 1356.8000000000002L426.0 1360.8000000000002Q415.0 1380.8000000000002 383.0 1430.8000000000002H559.0L582.0 1404.8000000000002Q585.0 1401.8000000000002 592.0 1393.8000000000002Q599.0 1385.8000000000002 603.5 1382.3000000000002Q608.0 1378.8000000000002 612.0 1378.8000000000002Q618.0 1378.8000000000002 639.5 1396.3000000000002Q661.0 1413.8000000000002 679.5 1433.8000000000002Q698.0 1453.8000000000002 698.0 1460.8000000000002Q687.0 1470.8000000000002 659.0 1471.8000000000002Q582.0 1543.8000000000002 523.0 1582.8000000000002H728.0ZM496.0 1582.8000000000002Q524.0 1538.8000000000002 559.0 1459.8000000000002H362.0Q320.0 1515.8000000000002 269.0 1567.8000000000002L305.0 1582.8000000000002ZM466.0 1751.8000000000002V1611.8000000000002H293.0V1751.8000000000002ZM737.0 1751.8000000000002V1611.8000000000002H555.0V1751.8000000000002ZM466.0 1780.8000000000002H293.0V1927.8000000000002H466.0ZM555.0 1780.8000000000002V1927.8000000000002H737.0V1780.8000000000002ZM724.0 2008.8000000000002Q800.0 2029.8000000000002 849.0 2061.8Q898.0 2093.8 919.5 2127.8Q941.0 2161.8 941.0 2191.8Q941.0 2215.8 929.0 2230.8Q917.0 2245.8 898.0 2245.8Q881.0 2245.8 862.0 2232.8Q847.0 2180.8 805.0 2121.8Q763.0 2062.8 715.0 2016.8000000000002ZM525.0 2013.8000000000002Q611.0 2043.8000000000002 650.5 2087.8Q690.0 2131.8 690.0 2173.8Q690.0 2198.8 677.5 2214.8Q665.0 2230.8 645.0 2230.8Q628.0 2230.8 608.0 2215.8Q602.0 2168.8 575.0 2114.8Q548.0 2060.8 515.0 2019.8000000000002ZM346.0 2014.8000000000002Q405.0 2050.8 432.5 2091.8Q460.0 2132.8 460.0 2170.8Q460.0 2199.8 446.0 2218.3Q432.0 2236.8 411.0 2236.8Q391.0 2236.8 370.0 2214.8Q371.0 2207.8 371.0 2191.8Q371.0 2150.8 361.0 2105.3Q351.0 2059.8 335.0 2018.8000000000002Z M891.0 2924.8Q891.0 3059.8 812.5 3142.3Q734.0 3224.8 622.5 3258.8Q511.0 3292.8 402.0 3292.8Q377.0 3292.8 377.0 3287.8Q377.0 3283.8 395.0 3280.3Q413.0 3276.8 416.0 3275.8Q581.0 3248.8 687.0 3158.8Q793.0 3068.8 793.0 2918.8Q793.0 2801.8 744.5 2733.3Q696.0 2664.8 630.0 2638.8Q564.0 2612.8 505.0 2612.8Q491.0 2612.8 484.0 2613.8Q496.0 2639.8 505.0 2678.8Q514.0 2717.8 514.0 2751.8Q514.0 2788.8 505.5 2837.8Q497.0 2886.8 477.0 2935.8Q446.0 3016.8 404.0 3079.8Q362.0 3142.8 321.5 3176.8Q281.0 3210.8 254.0 3210.8Q217.0 3210.8 183.5 3172.3Q150.0 3133.8 129.5 3074.3Q109.0 3014.8 109.0 2954.8Q109.0 2842.8 168.5 2757.8Q228.0 2672.8 322.5 2626.8Q417.0 2580.8 517.0 2580.8Q605.0 2580.8 691.0 2615.8Q777.0 2650.8 834.0 2728.3Q891.0 2805.8 891.0 2924.8ZM467.0 2614.8Q388.0 2623.8 323.0 2667.8Q258.0 2711.8 220.0 2780.3Q182.0 2848.8 182.0 2927.8Q182.0 2982.8 196.0 3021.3Q210.0 3059.8 229.0 3078.8Q248.0 3097.8 260.0 3097.8Q283.0 3097.8 316.0 3062.8Q349.0 3027.8 380.0 2978.8Q432.0 2899.8 454.5 2831.8Q477.0 2763.8 477.0 2688.8Q477.0 2652.8 467.0 2614.8Z M825.0 3660.8Q830.0 3655.8 840.0 3644.8Q850.0 3633.8 856.0 3633.8Q862.0 3633.8 883.5 3653.3Q905.0 3672.8 923.5 3694.3Q942.0 3715.8 942.0 3722.8Q937.0 3727.8 929.5 3729.8Q922.0 3731.8 905.0 3733.8Q880.0 3754.8 846.5 3777.8Q813.0 3800.8 784.0 3817.8L818.0 3847.8Q815.0 3863.8 792.0 3863.8H565.0Q594.0 3979.8 653.0 4073.8L676.0 4050.8Q713.0 4011.8 745.5 3967.3Q778.0 3922.8 793.0 3885.8Q900.0 3958.8 900.0 3972.8Q900.0 3975.8 891.0 3977.8L873.0 3978.8Q835.0 4007.8 780.0 4039.3Q725.0 4070.8 668.0 4095.8Q772.0 4248.8 947.0 4328.8L944.0 4338.8Q915.0 4341.8 892.0 4361.8Q869.0 4381.8 855.0 4415.8Q730.0 4329.8 654.5 4196.3Q579.0 4062.8 547.0 3863.8H534.0Q492.0 3901.8 425.0 3943.8Q509.0 4011.8 550.5 4107.3Q592.0 4202.8 592.0 4296.8Q592.0 4344.8 581.0 4384.3Q570.0 4423.8 551.0 4447.8Q534.0 4467.8 503.0 4477.3Q472.0 4486.8 424.0 4486.8Q423.0 4447.8 403.0 4426.8Q394.0 4417.8 372.0 4409.3Q350.0 4400.8 321.0 4394.8V4380.8Q355.0 4383.8 390.5 4386.3Q426.0 4388.8 450.0 4388.8Q461.0 4388.8 467.5 4386.8Q474.0 4384.8 478.0 4378.8Q492.0 4358.8 498.5 4318.3Q505.0 4277.8 502.0 4227.8Q414.0 4290.8 296.0 4341.3Q178.0 4391.8 56.0 4417.8L49.0 4402.8Q176.0 4358.8 294.5 4280.8Q413.0 4202.8 483.0 4114.8Q479.0 4099.8 470.0 4074.8Q395.0 4125.8 291.5 4171.3Q188.0 4216.8 88.0 4243.8L81.0 4229.8Q175.0 4189.8 271.5 4122.3Q368.0 4054.8 428.0 3986.8Q410.0 3958.8 406.0 3953.8Q275.0 4028.8 98.0 4073.8L91.0 4059.8Q178.0 4024.8 259.5 3972.3Q341.0 3919.8 403.0 3863.8H336.0Q277.0 3864.8 214.0 3877.8L189.0 3826.8Q244.0 3832.8 322.0 3834.8H670.0L723.0 3765.8L766.0 3801.8Q788.0 3757.8 803.0 3715.8H203.0Q204.0 3764.8 189.0 3800.3Q174.0 3835.8 149.0 3852.8Q132.0 3865.8 109.0 3865.8Q76.0 3865.8 65.0 3838.8Q62.0 3829.8 62.0 3821.8Q62.0 3805.8 71.5 3791.3Q81.0 3776.8 97.0 3767.8Q127.0 3750.8 150.0 3708.8Q173.0 3666.8 171.0 3619.8H185.0Q199.0 3660.8 200.0 3686.8H451.0Q451.0 3601.8 443.0 3552.8Q515.0 3568.8 543.0 3578.8Q571.0 3588.8 571.0 3595.8Q571.0 3600.8 563.0 3605.8L545.0 3616.8V3686.8H802.0Z"/></svg><svg class="hanko" role="img" aria-label="Sello con los caracteres de sirena" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 2300"><rect width="1280" height="2300" rx="60" fill="#B8402A"/><path fill="#FAFAF6" d="M613.0 354.79999999999995Q685.0 357.79999999999995 685.0 368.79999999999995Q685.0 372.79999999999995 675.0 379.79999999999995L657.0 390.79999999999995Q668.0 594.8 709.5 734.8Q751.0 874.8 843.5 973.8Q936.0 1072.8 1096.0 1134.8L1094.0 1146.8Q1051.0 1154.8 1024.0 1184.8Q997.0 1214.8 988.0 1263.8Q871.0 1198.8 801.0 1100.3Q731.0 1001.8 697.0 874.8Q663.0 747.8 650.0 575.8Q640.0 723.8 601.5 843.8Q563.0 963.8 467.5 1073.8Q372.0 1183.8 202.0 1268.8L192.0 1254.8Q324.0 1154.8 397.0 1039.8Q470.0 924.8 498.0 806.3Q526.0 687.8 532.0 543.8L533.0 508.79999999999995Q533.0 420.79999999999995 521.0 341.79999999999995Z M878.0 1593.8000000000002Q882.0 1588.8000000000002 889.0 1580.3000000000002Q896.0 1571.8000000000002 900.5 1567.8000000000002Q905.0 1563.8000000000002 909.0 1563.8000000000002Q915.0 1563.8000000000002 941.5 1582.3000000000002Q968.0 1600.8000000000002 991.0 1621.3000000000002Q1014.0 1641.8000000000002 1014.0 1648.8000000000002Q1004.0 1665.8000000000002 977.0 1670.8000000000002V1783.8000000000002Q979.0 1899.8000000000002 985.0 2003.8000000000002Q978.0 2012.8000000000002 943.0 2024.8000000000002Q908.0 2036.8000000000002 883.0 2036.8000000000002H864.0V1996.8000000000002H448.0V2020.8000000000002Q448.0 2028.8000000000002 426.5 2040.3000000000002Q405.0 2051.8 373.0 2054.8Q381.0 2092.8 381.0 2120.8Q381.0 2180.8 357.0 2222.3Q333.0 2263.8 297.0 2281.8Q280.0 2291.8 259.0 2291.8Q240.0 2291.8 224.5 2281.8Q209.0 2271.8 202.0 2253.8Q200.0 2247.8 200.0 2236.8Q200.0 2216.8 212.0 2200.3Q224.0 2183.8 244.0 2174.8Q280.0 2162.8 311.5 2130.3Q343.0 2097.8 352.0 2055.8H337.0V1678.8000000000002Q270.0 1730.8000000000002 196.0 1767.8000000000002L189.0 1758.8000000000002Q237.0 1716.8000000000002 284.5 1657.8000000000002Q332.0 1598.8000000000002 371.0 1531.8000000000002Q396.0 1488.8000000000002 417.5 1433.8000000000002Q439.0 1378.8000000000002 446.0 1337.8000000000002Q605.0 1377.8000000000002 605.0 1390.8000000000002Q605.0 1393.8000000000002 597.0 1395.8000000000002L578.0 1400.8000000000002Q555.0 1440.8000000000002 532.0 1472.8000000000002H685.0L712.0 1442.8000000000002Q718.0 1436.8000000000002 729.5 1424.3000000000002Q741.0 1411.8000000000002 747.0 1411.8000000000002Q753.0 1411.8000000000002 777.0 1432.3000000000002Q801.0 1452.8000000000002 822.5 1475.3000000000002Q844.0 1497.8000000000002 844.0 1504.8000000000002Q833.0 1515.8000000000002 805.0 1516.8000000000002Q720.0 1588.8000000000002 659.0 1622.8000000000002H854.0ZM631.0 1622.8000000000002Q661.0 1572.8000000000002 687.0 1500.8000000000002H511.0Q468.0 1558.8000000000002 419.0 1605.8000000000002L461.0 1622.8000000000002ZM595.0 1791.8000000000002V1650.8000000000002H448.0V1791.8000000000002ZM864.0 1791.8000000000002V1650.8000000000002H705.0V1791.8000000000002ZM595.0 1820.8000000000002H448.0V1968.8000000000002H595.0ZM705.0 1820.8000000000002V1968.8000000000002H864.0V1820.8000000000002ZM862.0 2047.8000000000002Q940.0 2064.8 990.5 2094.8Q1041.0 2124.8 1063.5 2158.8Q1086.0 2192.8 1086.0 2224.8Q1086.0 2252.8 1070.5 2270.8Q1055.0 2288.8 1031.0 2288.8Q1008.0 2288.8 988.0 2273.8Q973.0 2218.8 935.0 2159.3Q897.0 2099.8 853.0 2054.8ZM657.0 2050.8Q750.0 2075.8 794.0 2120.3Q838.0 2164.8 838.0 2209.8Q838.0 2237.8 822.0 2256.8Q806.0 2275.8 782.0 2275.8Q761.0 2275.8 737.0 2257.8Q731.0 2207.8 705.5 2152.3Q680.0 2096.8 648.0 2056.8ZM480.0 2051.8Q546.0 2085.8 576.0 2127.8Q606.0 2169.8 606.0 2208.8Q606.0 2239.8 589.5 2260.8Q573.0 2281.8 549.0 2281.8Q522.0 2281.8 499.0 2254.8Q501.0 2234.8 501.0 2222.8Q501.0 2143.8 469.0 2055.8Z"/></svg></div>
+</header>
+
+<section class="chef" aria-labelledby="t-chef">
+<p class="sobre">Especialidad del chef</p>
+<h2 id="t-chef">K’úum Roll <span>199</span></h2>
+<p>Rollo de cangrejo frito con pimienta limón, aguacate, camote y queso crema, con salsa chipotle, flor de calabaza y brotes de betabel.</p>
+</section>
+
+<section class="seccion" id="entradas" role="tabpanel" aria-labelledby="b-entradas" tabindex="-1">
+<header><p class="sobre">Para empezar y compartir</p><h2>Entradas</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Camarones Rokka <b>145</b></h3><p>Camarones en tempura, crujientes, bañados en salsa chipotle sobre ensalada de lechugas y col morada.</p></article>
+<article class="plat"><h3>Edamames con Sal <b>59</b></h3><p>Vainas tiernas de soya cocidas al momento y terminadas con sal de grano.</p></article>
+<article class="plat"><h3>Dorayaki <b>55</b></h3><p>Dos panqueques japoneses de miel, suaves y dorados, rellenos de pasta dulce de frijol rojo.</p></article>
+<article class="plat"><h3>Mini Taiyaki <b>59</b></h3><p>Cuatro pastelitos japoneses en forma de pez, dorados en molde y rellenos de chocolate.</p></article>
+</section>
+
+<section class="seccion" id="fuertes" role="tabpanel" aria-labelledby="b-fuertes" tabindex="-1">
+<header><p class="sobre">Rollos, tazón y ramen</p><h2>Platos fuertes</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Mango Sushi <b>185</b> <span class="marca">EMPANIZADO</span></h3><p>Rollo de camarón empanizado, queso crema y pepino, cubierto con láminas de mango y nuez caramelizada.</p></article>
+<article class="plat"><h3>Tropical Sushi <b>169</b></h3><p>Rollo de atún spicy y pepino, cubierto con mango fresco y pico de mango con cebolla, cebollín y limón.</p></article>
+<article class="plat"><h3>Ramen Chashu <b>165</b></h3><p>Caldo de la casa con pasta, láminas de pork belly, huevo cocido, narutomaki, alga nori y cebollín.</p></article>
+<article class="plat"><h3>Soho Mix <b>229</b></h3><p>Tazón de arroz shari con cubos de atún, salmón, mango y aguacate, mezclados con salsa teriyaki y cebollín.</p></article>
+</section>
+
+<section class="seccion" id="postres" role="tabpanel" aria-labelledby="b-postres" tabindex="-1">
+<header><p class="sobre">Para cerrar</p><h2>Postres</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Tarta de Queso y Té Verde <b>65</b></h3><p>Tarta fría de queso con matcha, sobre una base de galleta y sésamo tostado.</p></article>
+<article class="plat"><h3>Mochi de Fresa <b>49</b></h3><p>Masa suave de arroz glutinoso rellena de una fresa fresca y crema dulce.</p></article>
+<article class="plat"><h3>Bizcocho de Jengibre y Chocolate <b>55</b></h3><p>Bizcocho de chocolate con jengibre confitado, barnizado con mermelada de jengibre y sésamo tostado.</p></article>
+</section>
+
+<section class="seccion" id="bebidas" role="tabpanel" aria-labelledby="b-bebidas" tabindex="-1">
+<header><p class="sobre">De la barra</p><h2>Bebidas</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Matcha Latte <b>55</b> <span class="marca">FRÍO O CALIENTE</span></h3><p>Té verde japonés batido con leche y un toque de azúcar.</p></article>
+<article class="plat"><h3>Maneki Dokuro <b>169</b> <span class="marca gris">SOLO +18</span></h3><p>Coctel de sake, tequila blanco y licor de naranja, con jarabe de vainilla y canela.</p></article>
+</section>
+
+<section class="seccion" id="infantil" role="tabpanel" aria-labelledby="b-infantil" tabindex="-1">
+<header><p class="sobre">Sin picante ni pescado crudo</p><h2>Menú infantil</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Lil Makis <b>119</b></h3><p>Dos rollitos, uno de mango con queso crema y otro de kanikama, con cuatro bolitas crujientes de macarrones con queso.</p></article>
+<article class="plat"><h3>Dragon Balls <b>109</b></h3><p>Tres bolitas empanizadas de papa y queso con un camarón al centro, acompañadas de verduras salteadas con aceite de ajonjolí.</p></article>
+</section>
+
+<section class="seccion mesa" aria-labelledby="t-mesa">
+<header><p class="sobre">Si no sabes por dónde empezar</p><h2 id="t-mesa">Arma tu mesa</h2><svg class="orla" aria-hidden="true" width="48" height="11" viewBox="0 0 48 11" fill="none" stroke="currentColor"><path d="M1 10.5a7 7 0 0 1 14 0M4.5 10.5a3.5 3.5 0 0 1 7 0M17 10.5a7 7 0 0 1 14 0M20.5 10.5a3.5 3.5 0 0 1 7 0M33 10.5a7 7 0 0 1 14 0M36.5 10.5a3.5 3.5 0 0 1 7 0"/></svg></header>
+<article class="plat"><h3>Para dos</h3><p>Edamames con Sal al centro, un K’úum Roll y un Mango Sushi para compartir, y un Mochi de Fresa para cada quien.</p></article>
+<article class="plat"><h3>Para cuatro</h3><p>Camarones Rokka y Edamames con Sal para abrir; K’úum Roll, Tropical Sushi, Soho Mix y Ramen Chashu al centro; para cerrar, Tarta de Queso y Té Verde y Mini Taiyaki.</p></article>
+</section>
+
+<aside class="leyenda" aria-labelledby="t-ley">
+<p class="sobre">Del folclor japonés</p>
+<h2 id="t-ley">La leyenda del ningyo</h2>
+<p>En Japón, la sirena se llama ningyo, «pez humano». Los relatos antiguos dicen que vive en mar abierto y que casi nunca se deja ver.</p>
+<p>El más conocido cuenta que una joven probó su carne y vivió ochocientos años.</p>
+<p class="guino">Aquí no prometemos tanto: sí una mesa larga y sin prisa.</p>
+</aside>
+
+<footer class="pie">
+<p>Cena, de 5:00 a 11:00 p. m. · San Francisco de Campeche</p>
+<p>Precios en pesos mexicanos, con IVA incluido. Nuestra cocina maneja pescado crudo, mariscos, huevo, lácteos, trigo, nueces y ajonjolí: avisa a tu mesero si tienes alguna alergia. Bebidas con alcohol solo para mayores de 18 años.</p>
+</footer>
+</main>
+
+<nav class="barra" aria-label="Secciones de la carta"><div role="tablist">
+<button type="button" role="tab" id="b-entradas" aria-controls="entradas" aria-selected="true">Entradas</button>
+<button type="button" role="tab" id="b-fuertes" aria-controls="fuertes" aria-selected="false">Fuertes</button>
+<button type="button" role="tab" id="b-postres" aria-controls="postres" aria-selected="false">Postres</button>
+<button type="button" role="tab" id="b-bebidas" aria-controls="bebidas" aria-selected="false">Bebidas</button>
+<button type="button" role="tab" id="b-infantil" aria-controls="infantil" aria-selected="false">Infantil</button>
+</div></nav>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var tabs=[].slice.call(document.querySelectorAll('.barra [role=tab]'));
+function ver(id,mover){
+tabs.forEach(function(t){
+var on=t.getAttribute('aria-controls')===id;
+t.setAttribute('aria-selected',on?'true':'false');
+document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+});
+if(mover){var p=document.getElementById(id);p.scrollIntoView({block:'start'});p.focus({preventScroll:true});}
+}
+tabs.forEach(function(t,i){
+t.addEventListener('click',function(){ver(t.getAttribute('aria-controls'),true);});
+t.addEventListener('keydown',function(e){
+if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();n.click();
+});
+});
+ver('entradas',false);
+})();
+</script>
+</body>
+</html>
